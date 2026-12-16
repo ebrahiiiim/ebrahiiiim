@@ -1,67 +1,28 @@
-<div align="center">
-
 # Hi, I'm Ebrahim Khaled 👋
 
-### Front-End Developer
+**Front-End Developer | Software Engineering Student**
 
-*Crafting refined digital experiences where precision meets emotion.*
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&vCenter=true&width=600&lines=Building+modern+responsive+web+apps;Crafting+clean+UI+with+React+%26+TypeScript;Focused+on+performance+%26+user+experience)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-navy-kappa.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ebrahim-khaled-496a09359)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ek308@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ebrahim-khaled-496a09359)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1F2937?style=for-the-badge)](https://portfolio2-navy-kappa.vercel.app)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge)](mailto:ek308@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=ebrahiiiim&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
 
-</div>
+### 🧑‍💻 About Me
 
----
-
-### 👨‍💻 About Me
-
-- Front-End Developer based in **Mansoura, Egypt**
-- Software Engineering student at **Faculty of Computers and Information — Mansoura University**
-- Focused on building fast, responsive, and interactive web applications with **React**, **TypeScript**, and **Tailwind CSS**
-- Completed **NTI Front-End Web Development Training**
-- Open to **Front-End internships**, **freelance opportunities**, and **collaborations**
-
----
+I build modern, responsive web applications with React, TypeScript, and Tailwind CSS — focusing on clean UI, smooth interactions, and maintainable code.
 
 ### 🛠️ Tech Stack
 
-**Core Front-End**
+![Tech Stack](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,bootstrap,vite,supabase,figma,git,github)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![Styling](https://img.shields.io/badge/Styling-Tailwind_CSS_%7C_Framer_Motion-0EA5E9?style=flat-square&labelColor=555555)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-Responsive_Design_%7C_Figma-0284C7?style=flat-square&labelColor=555555)
+![Tools](https://img.shields.io/badge/Tools-Vite_%7C_Supabase_%7C_REST_APIs-0369A1?style=flat-square&labelColor=555555)
 
-**UI, Styling & Animation**
+### 🚀 Featured Projects
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-**Tools & Ecosystem**
-
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### 🚀 Featured Project
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Personal Portfolio](https://github.com/ebrahiiiim/portfolio2)** | Modern responsive Front-End Developer portfolio with smooth animations, interactive sections, and contact integration. | React, TypeScript, Tailwind CSS, Framer Motion, Vite, Supabase | [Live Demo](https://portfolio2-navy-kappa.vercel.app) · [Source](https://github.com/ebrahiiiim/portfolio2) |
-
----
-
-<div align="center">
-
-📫 **Let's build something great together!**  
-[Portfolio](https://portfolio2-navy-kappa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ebrahim-khaled-496a09359) · [ek308@gmail.com](mailto:ek308@gmail.com)
-
-</div>
+| Project | Description |
+| :--- | :--- |
+| **[Personal Portfolio](https://github.com/ebrahiiiim/portfolio2)** | Modern responsive Front-End Developer portfolio with Framer Motion animations, interactive sections, and EmailJS/Supabase contact integration. React 19, TypeScript, Tailwind CSS, Vite. · [Live Demo](https://portfolio2-navy-kappa.vercel.app) |
