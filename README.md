@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ebrahim-khaled-496a09359)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-1F2937?style=for-the-badge)](https://portfolio2-navy-kappa.vercel.app)
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge)](mailto:ek308@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge)](mailto:ebrahiimkhaled5@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=ebrahiiiim&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
 
 ### 🧑‍💻 About Me
